@@ -26,3 +26,7 @@ Kullanıcının gönderdiği basılı şecere fotoğrafı `assets/gulino10-oriji
 
 ## ISCH v4 — 02.12.2026
 ZIP dosyasını açın; içindeki index.html, haberler.html, arma.html, isch.html, modern.css ve diğer dosyaları sitenin yayınlanan dizinine, mevcut dosyaların üzerine kopyalayın. ZIP dosyasını tek başına yüklemeyin. Yayın kontrolü: haberler.html?v=20261202-isch-v4, arma.html?v=20261202-isch-v4, isch.html. Altbilgide Site release: 2026-12-02 · ISCH v4 görünür.
+
+
+## 2026-12-02 — Legal v5
+Yayın ve hukuki çerçeve: `hukuki-cerceve.html` (İngilizce ve Türkçe tam metin, 11 dilli menü), 17 sayfalık araştırma PDF’si, hukuki kaynaklar, haberler ve arşiv bağlantıları. Dosyaları depo ana dizinine yükleyin.
