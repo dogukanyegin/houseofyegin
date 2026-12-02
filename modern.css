@@ -41,3 +41,6 @@
 @media(max-width:850px){.footer-email-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:570px){.house-contact-panel{padding:15px}.email-address-grid{grid-template-columns:1fr}.email-address-card{padding:16px}.footer-email-grid{grid-template-columns:1fr 1fr;gap:18px 13px}.footer-email-item a{font-size:.73rem}}
 @media(max-width:370px){.footer-email-grid{grid-template-columns:1fr}.footer-email-item a{font-size:.86rem}}
+
+/* ISCH record, December 2026 */
+.isch-record{margin-block:32px;padding-block:25px;border-block-start:2px solid var(--line);scroll-margin-top:20px}.isch-record h3{color:var(--blue)}.isch-record .isch-source{font-size:.86rem;color:var(--muted)}.isch-links{display:flex;flex-direction:column;align-items:flex-start;gap:10px;overflow-wrap:anywhere}.isch-shield{margin:24px 0 0;max-width:240px}.isch-shield img{width:100%;height:auto;object-fit:contain}.isch-shield figcaption{font-size:.85rem;color:var(--muted);text-align:center;margin-top:8px}.news-thumb img[src$="personal-shield-2026.webp"]{object-fit:contain;background:#f6f7f8}
