@@ -1,5 +1,10 @@
 # HOUSE OF YEGIN — YENİ ÇOK SAYFALI WEB SİTESİ
 
+## 11 Aralık 2026 — GÜLİNO (10) araştırma eki
+
+[Şecere sayfasına](secere.html#arastirma-eki-2026-12-11) yeni bulgular eklendi. [C–E ekinin dört sayfalık PDF’si](documents/house-of-yegin-genealogy-supplement-2026-12-11.pdf) Belge Arşivi’nde; önceki 18 sayfalık baskı korunmuştur.
+
+
 Bu sürüm, royalhouseofgeorgia.ge sitesinin **bilgi mimarisini ve bölüm akışını** örnek alır: üstte logo ve iki kademeli açılır menüler, geniş ana slayt, hane ve belge bölümleri, galeri, haberler, ayrı alt sayfalar, yan sütun, çok kolonlu alt bilgi. Referans sitenin kodu, metinleri, görselleri ve birebir görsel tasarımı kopyalanmamıştır.
 
 ## Kurulum
