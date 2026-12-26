@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://houseofyegin.se/sitemap.xml
